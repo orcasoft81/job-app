@@ -79,7 +79,7 @@
                                 id="new_resume" 
                                 value="new_resume" 
                                 class="mr-2"
-                                {{ old('resume_option') == 'new_resume_'.$resume->id ? 'checked' : '' }}
+                                {{ old('resume_option') == 'new_resume' ? 'checked' : '' }}
                                 @error ('resume_option') class="border-red-500 text-sm" @else class="border-gray-600" @enderror
                             />
                             <x-input-label class="text-white cursor-pointer" for="new_resume"  value="upload a new resume:"/>
